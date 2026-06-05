@@ -1,0 +1,219 @@
+{
+  "plans": [
+    {
+      "id": "shape_power",
+      "name": "Build strength — Habesha Power",
+      "goalIndexes": [0],
+      "workouts": [
+        {
+          "id": "et_fb1",
+          "title": "Full Body — Starter",
+          "image": "assets/img/what_1.png",
+          "exercises": "8 Exercises",
+          "time": "25mins",
+          "kcal": "220",
+          "equipment": [
+            {"image": "assets/img/bottle.png", "title": "Water 1L"},
+            {"image": "assets/img/skipping_rope.png", "title": "Mat / towel"}
+          ],
+          "exerciseSets": [
+            {
+              "name": "Warm-up",
+              "set": [
+                {"image": "assets/img/img_1.png", "title": "March in place", "value": "03:00"},
+                {"image": "assets/img/img_2.png", "title": "Arm circles", "value": "12x"}
+              ]
+            },
+            {
+              "name": "Main set",
+              "set": [
+                {"image": "assets/img/img_2.png", "title": "Bodyweight squats", "value": "15x"},
+                {"image": "assets/img/img_1.png", "title": "Push-ups (knee ok)", "value": "10x"},
+                {"image": "assets/img/img_2.png", "title": "Glute bridge", "value": "12x"},
+                {"image": "assets/img/img_1.png", "title": "Plank hold", "value": "00:45"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "et_up1",
+          "title": "Upper Focus",
+          "image": "assets/img/what_2.png",
+          "exercises": "9 Exercises",
+          "time": "28mins",
+          "kcal": "200",
+          "equipment": [
+            {"image": "assets/img/bottle.png", "title": "Water"}
+          ],
+          "exerciseSets": [
+            {
+              "name": "Set 1",
+              "set": [
+                {"image": "assets/img/img_1.png", "title": "Wall push-ups", "value": "12x"},
+                {"image": "assets/img/img_2.png", "title": "Superman hold", "value": "10x"}
+              ]
+            },
+            {
+              "name": "Set 2",
+              "set": [
+                {"image": "assets/img/img_2.png", "title": "Tricep dips (chair)", "value": "10x"},
+                {"image": "assets/img/img_1.png", "title": "Dead bug", "value": "12x"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "et_core1",
+          "title": "Core & Balance",
+          "image": "assets/img/what_3.png",
+          "exercises": "7 Exercises",
+          "time": "20mins",
+          "kcal": "160",
+          "equipment": [],
+          "exerciseSets": [
+            {
+              "name": "Core",
+              "set": [
+                {"image": "assets/img/img_1.png", "title": "Bicycle crunch", "value": "20x"},
+                {"image": "assets/img/img_2.png", "title": "Side plank each side", "value": "00:30"},
+                {"image": "assets/img/img_1.png", "title": "Bird dog", "value": "10x each"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lean_tone",
+      "name": "Lean & tone — steady burn",
+      "goalIndexes": [1],
+      "workouts": [
+        {
+          "id": "et_lt1",
+          "title": "Total body circuit",
+          "image": "assets/img/what_1.png",
+          "exercises": "10 Exercises",
+          "time": "32mins",
+          "kcal": "240",
+          "equipment": [{"image": "assets/img/skipping_rope.png", "title": "Jump rope optional"}],
+          "exerciseSets": [
+            {
+              "name": "Circuit A",
+              "set": [
+                {"image": "assets/img/img_2.png", "title": "Jumping jacks", "value": "30x"},
+                {"image": "assets/img/img_1.png", "title": "Lunges alternating", "value": "16x"},
+                {"image": "assets/img/img_2.png", "title": "Mountain climbers", "value": "20x"}
+              ]
+            },
+            {
+              "name": "Circuit B",
+              "set": [
+                {"image": "assets/img/img_1.png", "title": "Slow squats", "value": "15x"},
+                {"image": "assets/img/img_2.png", "title": "High knees", "value": "00:45"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "et_lt2",
+          "title": "Lower body sculpt",
+          "image": "assets/img/what_2.png",
+          "exercises": "8 Exercises",
+          "time": "26mins",
+          "kcal": "210",
+          "equipment": [],
+          "exerciseSets": [
+            {
+              "name": "Legs",
+              "set": [
+                {"image": "assets/img/img_2.png", "title": "Sumo squat pulse", "value": "12x"},
+                {"image": "assets/img/img_1.png", "title": "Single-leg RDL", "value": "10x each"},
+                {"image": "assets/img/img_2.png", "title": "Calf raises", "value": "20x"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "et_lt3",
+          "title": "Active recovery walk-out",
+          "image": "assets/img/what_3.png",
+          "exercises": "6 Exercises",
+          "time": "18mins",
+          "kcal": "120",
+          "equipment": [],
+          "exerciseSets": [
+            {
+              "name": "Flow",
+              "set": [
+                {"image": "assets/img/img_1.png", "title": "Inchworm walk-out", "value": "8x"},
+                {"image": "assets/img/img_2.png", "title": "Cat-cow", "value": "01:00"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fat_loss",
+      "name": "Fat loss — cardio + strength",
+      "goalIndexes": [2],
+      "workouts": [
+        {
+          "id": "et_fl1",
+          "title": "HIIT lite (no gym)",
+          "image": "assets/img/what_1.png",
+          "exercises": "9 Exercises",
+          "time": "30mins",
+          "kcal": "280",
+          "equipment": [{"image": "assets/img/bottle.png", "title": "Water"}],
+          "exerciseSets": [
+            {
+              "name": "Intervals",
+              "set": [
+                {"image": "assets/img/img_2.png", "title": "Fast feet", "value": "00:30"},
+                {"image": "assets/img/img_1.png", "title": "Rest", "value": "00:30"},
+                {"image": "assets/img/img_2.png", "title": "Burpees (step-back)", "value": "8x"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "et_fl2",
+          "title": "Strength + walk",
+          "image": "assets/img/what_2.png",
+          "exercises": "8 Exercises",
+          "time": "35mins",
+          "kcal": "250",
+          "equipment": [],
+          "exerciseSets": [
+            {
+              "name": "Strength",
+              "set": [
+                {"image": "assets/img/img_1.png", "title": "Squat to overhead reach", "value": "15x"},
+                {"image": "assets/img/img_2.png", "title": "Brisk march in place", "value": "03:00"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "et_fl3",
+          "title": "Core finisher",
+          "image": "assets/img/what_3.png",
+          "exercises": "7 Exercises",
+          "time": "22mins",
+          "kcal": "170",
+          "equipment": [],
+          "exerciseSets": [
+            {
+              "name": "Finisher",
+              "set": [
+                {"image": "assets/img/img_2.png", "title": "Russian twist", "value": "20x"},
+                {"image": "assets/img/img_1.png", "title": "Leg lowers", "value": "12x"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

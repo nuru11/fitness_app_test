@@ -1,0 +1,31 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = '../build'
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+// AGP 8+ requires namespace; many older Flutter plugins only declare package in AndroidManifest.xml.
+subprojects { subproject ->
+    subproject.plugins.withId("com.android.library") {
+        def manifest = subproject.file("src/main/AndroidManifest.xml")
+        if (manifest.exists()) {
+            def text = manifest.getText("UTF-8")
+            def m = text =~ /package\s*=\s*["']([^"']+)["']/
+            if (m.find()) {
+                subproject.android.namespace = m.group(1)
+            }
+        }
+    }
+}
+subprojects {
+    project.evaluationDependsOn(':app')
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.layout.buildDirectory
+}

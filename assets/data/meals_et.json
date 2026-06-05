@@ -1,0 +1,180 @@
+{
+  "meals": [
+    {
+      "id": "m1",
+      "name": "Injera with Shiro Wat",
+      "description": "Chickpea or lentil stew with teff injera — fiber-rich and filling.",
+      "ingredients": ["Injera (teff)", "Shiro powder", "Onion", "Berbere", "Oil"],
+      "tags": ["vegan", "fasting_friendly", "high_fiber"],
+      "calories": 420,
+      "proteinG": 16,
+      "image": "assets/img/m_1.png",
+      "mealType": "Lunch"
+    },
+    {
+      "id": "m2",
+      "name": "Misir Wat + Gomen",
+      "description": "Red lentil stew with mild collard greens — classic combo.",
+      "ingredients": ["Red lentils", "Berbere", "Onion", "Gomen (collards)", "Injera"],
+      "tags": ["vegan", "fasting_friendly", "high_protein"],
+      "calories": 450,
+      "proteinG": 22,
+      "image": "assets/img/m_2.png",
+      "mealType": "Lunch"
+    },
+    {
+      "id": "m3",
+      "name": "Atakilt Wat",
+      "description": "Turmeric cabbage, potato, and carrot stew — gentle on the stomach.",
+      "ingredients": ["Potato", "Carrot", "Cabbage", "Turmeric", "Onion"],
+      "tags": ["vegan", "fasting_friendly"],
+      "calories": 320,
+      "proteinG": 8,
+      "image": "assets/img/m_3.png",
+      "mealType": "Lunch"
+    },
+    {
+      "id": "m4",
+      "name": "Firfir (mild)",
+      "description": "Shredded injera tossed with mild spiced sauce — use whole teff injera.",
+      "ingredients": ["Day-old injera", "Onion", "Tomato", "Berbere (light)", "Oil"],
+      "tags": ["vegetarian_option"],
+      "calories": 480,
+      "proteinG": 12,
+      "image": "assets/img/m_4.png",
+      "mealType": "Breakfast"
+    },
+    {
+      "id": "m5",
+      "name": "Genfo (barley version)",
+      "description": "Thick porridge — choose barley or oat flour for extra fiber.",
+      "ingredients": ["Barley flour", "Water", "Kibe or oil (optional)", "Spices"],
+      "tags": ["high_fiber"],
+      "calories": 380,
+      "proteinG": 10,
+      "image": "assets/img/m_1.png",
+      "mealType": "Breakfast"
+    },
+    {
+      "id": "m6",
+      "name": "Bozena Shiro",
+      "description": "Shiro with lean beef cubes — higher protein for training days.",
+      "ingredients": ["Lean beef", "Shiro", "Onion", "Injera"],
+      "tags": ["high_protein"],
+      "calories": 520,
+      "proteinG": 35,
+      "image": "assets/img/m_2.png",
+      "mealType": "Dinner"
+    },
+    {
+      "id": "m7",
+      "name": "Timatim Fitfit",
+      "description": "Tomato, onion, and pepper salad with injera pieces — fresh and light.",
+      "ingredients": ["Tomato", "Onion", "Jalapeño", "Injera", "Lemon"],
+      "tags": ["vegan", "fasting_friendly", "low_oil"],
+      "calories": 280,
+      "proteinG": 9,
+      "image": "assets/img/m_3.png",
+      "mealType": "Lunch"
+    },
+    {
+      "id": "m8",
+      "name": "Kinche (cracked wheat)",
+      "description": "Cracked wheat breakfast with spiced oil — swap niter kibbeh for olive oil.",
+      "ingredients": ["Cracked wheat", "Onion", "Oil", "Salt"],
+      "tags": ["vegan", "high_fiber"],
+      "calories": 340,
+      "proteinG": 11,
+      "image": "assets/img/m_4.png",
+      "mealType": "Breakfast"
+    },
+    {
+      "id": "m9",
+      "name": "Duba Alicha",
+      "description": "Mild pumpkin stew — comforting and vitamin-rich.",
+      "ingredients": ["Pumpkin", "Onion", "Turmeric", "Ginger", "Injera"],
+      "tags": ["vegan", "fasting_friendly"],
+      "calories": 300,
+      "proteinG": 6,
+      "image": "assets/img/m_1.png",
+      "mealType": "Dinner"
+    },
+    {
+      "id": "m10",
+      "name": "Yemisir Kik Alicha",
+      "description": "Yellow split peas, mild — great protein without heavy spice.",
+      "ingredients": ["Yellow split peas", "Onion", "Turmeric", "Garlic", "Injera"],
+      "tags": ["vegan", "fasting_friendly", "high_protein"],
+      "calories": 400,
+      "proteinG": 20,
+      "image": "assets/img/m_2.png",
+      "mealType": "Lunch"
+    },
+    {
+      "id": "m11",
+      "name": "Grilled fish with Gomen",
+      "description": "Lake fish style plate with greens — omega-3s and greens.",
+      "ingredients": ["Fish fillet", "Lemon", "Gomen", "Mitmita (optional)"],
+      "tags": ["high_protein", "pescatarian"],
+      "calories": 410,
+      "proteinG": 38,
+      "image": "assets/img/m_3.png",
+      "mealType": "Dinner"
+    },
+    {
+      "id": "m12",
+      "name": "Shimbra Asa (chickpea flour)",
+      "description": "Chickpea ‘fish’ — fasting-season protein trick.",
+      "ingredients": ["Chickpea flour", "Berbere", "Onion", "Oil"],
+      "tags": ["vegan", "fasting_friendly", "high_protein"],
+      "calories": 360,
+      "proteinG": 18,
+      "image": "assets/img/m_4.png",
+      "mealType": "Dinner"
+    },
+    {
+      "id": "m13",
+      "name": "Teff porridge + banana",
+      "description": "Quick recovery breakfast — carbs plus potassium.",
+      "ingredients": ["Teff flour", "Milk or water", "Banana", "Honey (optional)"],
+      "tags": ["high_fiber"],
+      "calories": 350,
+      "proteinG": 12,
+      "image": "assets/img/m_1.png",
+      "mealType": "Breakfast"
+    },
+    {
+      "id": "m14",
+      "name": "Azifa (cold lentil salad)",
+      "description": "Green lentil salad with mustard — protein-packed snack meal.",
+      "ingredients": ["Green lentils", "Mustard", "Onion", "Jalapeño"],
+      "tags": ["vegan", "fasting_friendly", "high_protein"],
+      "calories": 290,
+      "proteinG": 19,
+      "image": "assets/img/m_2.png",
+      "mealType": "Lunch"
+    },
+    {
+      "id": "m15",
+      "name": "Beyaynetu (vegetarian platter)",
+      "description": "Mixed vegan wats on injera — variety without meat.",
+      "ingredients": ["Injera", "Shiro", "Gomen", "Atkilt", "Misir"],
+      "tags": ["vegan", "fasting_friendly"],
+      "calories": 550,
+      "proteinG": 20,
+      "image": "assets/img/m_3.png",
+      "mealType": "Lunch"
+    },
+    {
+      "id": "m16",
+      "name": "Kitfo (lean, rare) alternative: sautéed",
+      "description": "For higher protein: request fully cooked lean kitfo with greens.",
+      "ingredients": ["Lean beef", "Kibe (optional)", "Mitmita", "Gomen"],
+      "tags": ["high_protein"],
+      "calories": 480,
+      "proteinG": 42,
+      "image": "assets/img/m_4.png",
+      "mealType": "Dinner"
+    }
+  ]
+}
